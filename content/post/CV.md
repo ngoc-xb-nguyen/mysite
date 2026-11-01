@@ -31,6 +31,10 @@ title: "CV"
 ## 👩‍💼Professional Experiences
 #
 
+📅 9/2026 - 11/2026
+**🔹 {{< colorforresearch color="darkblue" >}}Technical Officer {{< /colorforresearch >}}**
+*School of Animal and Veterinary Sciences, Adelaide University, Australia*
+
 
 📅 9/2025 - present
 **🔹 {{< colorforresearch color="darkblue" >}} Research & Teaching Assistant (Casual staff) {{< /colorforresearch >}}**
