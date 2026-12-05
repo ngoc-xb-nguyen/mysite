@@ -1,0 +1,10 @@
+<div class="sir-container">
+  <div class="sir image-container">
+    {{ $imageNames := slice "sir.jpg"  }}
+    {{ range $imageNames }}
+      <div class="sir-item">
+        <img src="{{ printf "sir/%s" . | absURL }}" alt="sir">
+      </div>
+    {{ end }}
+  </div>
+</div>

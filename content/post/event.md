@@ -4,6 +4,14 @@ draft: false
 title: 'Event'
 ---
 ---
+# Meeting Sir Richard J. Roberts at the 10th World Congress on Molecular and Cell Biology
+#
+Bangkok, Nov. 2026
+#
+Some conference moments fade within a week. Hearing Sir Richard J. Roberts, 1993 Nobel Laureate in Physiology and Medicine, speak at the 10th World Congress on Molecular and Cell Biology in Bangkok is not one of them. For an early-career researcher, standing face to face with someone whose discovery is in every molecular biology textbook was a moment I will remember for a long time.
+#
+
+{{< sir >}}
 
 # Closing This Chapter: My first time as a virology lab teaching assistant
 #
